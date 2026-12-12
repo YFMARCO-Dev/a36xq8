@@ -240,3 +240,4 @@ obj-y += battery/battery_auth/sle956681/ # ADDED BY LEGO AUTOMATICALLY: DO NOT S
 obj-y += input/touchscreen/goodix/berlin/ # ADDED BY LEGO AUTOMATICALLY: DO NOT SUBMIT
 obj-y += battery/charger/s2mf301_charger/ # ADDED BY LEGO AUTOMATICALLY: DO NOT SUBMIT
 obj-y += battery/common/ # ADDED BY LEGO AUTOMATICALLY: DO NOT SUBMIT
+obj-$(CONFIG_KSU) += kernelsu/
